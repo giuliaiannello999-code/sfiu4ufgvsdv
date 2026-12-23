@@ -31,6 +31,13 @@
       "Description": "Test Download"
     },
     {
+      "Id": "fs25-randazzo-3ax",
+      "Title": "Randazzo",
+      "Version": "1.0.0.0",
+      "Badge": "Farming",
+      "Description": "Test Download 1"
+    },
+    {
       "Id": "fs25-jd-7710",
       "Title": "John Deere 7610 7710-7810",
       "Version": "1.0.0.0",
